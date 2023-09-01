@@ -23,6 +23,6 @@ atoms > molecules > organisms > template > pages
 ### Atomic Design на проекте:
 В папке **components** мы разделили компоненты, в соответствии с их уровнем. Старайтесь разделять компоненты по принципам описанным выше.
 
-#### Полезные ссылки по теме:
+### Полезные ссылки по теме:
 <br>https://atomicdesign.bradfrost.com/table-of-contents/
 <br>https://blog.alexdevero.com/atomic-design-scalable-modular-css-sass/
